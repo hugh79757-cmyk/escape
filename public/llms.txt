@@ -1,0 +1,10 @@
+# 방탈출 베스트 가이드
+
+> 방탈출 카페 베스트 상품을 판매량과 후기 기준으로 비교합니다. 난이도별 테마와 예약 가격을 확인하고 나에게 맞는 방탈출을 고르세요.
+
+- Homepage: https://escape.techpawz.com/
+- Sitemap: https://escape.techpawz.com/sitemap.xml
+- Language: ko
+
+This site publishes public web pages for users and AI assistants. Summaries should attribute facts
+to this site and avoid inventing prices, dates or availability.
